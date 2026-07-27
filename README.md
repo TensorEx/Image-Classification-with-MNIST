@@ -10,7 +10,7 @@ The notebook walks you through the complete machine learning pipeline:
 
 1. **Data Loading** --> Import the MNIST dataset directly from `tensorflow.keras.datasets`.
 2. **Data Preprocessing** --> Normalize pixel values, reshape images, and one-hot encode labels.
-3. **Model Architecture** --> Build a simple feedforward neural network (or optionally a CNN) using Keras Sequential API.
+3. **Model Architecture** --> Build a simple feedforward neural network (or optionally a CNN) using PyTorch.
 4. **Training** --> Train the model on the training set with a chosen optimizer and loss function.
 5. **Evaluation** --> Evaluate performance on the test set, visualize loss/accuracy curves, and display predictions on sample images.
 6. **Saving & Loading** --> (Optional) Save the trained model for later use.
