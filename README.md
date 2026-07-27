@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/30418122/README.md)
 # Image Classification with MNIST
 
 This repository contains a Jupyter Notebook that demonstrates how to build and train a neural network for image classification on the famous **MNIST dataset** (handwritten digit recognition). The project serves as a beginner-friendly introduction to deep learning using Python and TensorFlow/Keras.
