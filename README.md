@@ -4,6 +4,16 @@ This repository contains a Jupyter Notebook that demonstrates how to build and t
 
 ---
 
+## 📁 Project Structure
+
+```
+Image-Classification-with-MNIST/
+├── image-classification.ipynb   # Main Jupyter Notebook with all code and explanations
+└── README.md                    # This file
+```
+
+---
+
 ## 🧠 Overview
 
 The notebook walks you through the complete machine learning pipeline:
